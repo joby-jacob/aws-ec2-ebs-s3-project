@@ -28,6 +28,11 @@ EC2 (Ubuntu) → Nginx → EBS Mounted Storage → S3 Backup
 * Security Group allowing SSH (22) and HTTP (80)
 * Key pair for SSH access
 
+## Architecture Diagram
+
+![Architecture Diagram](aws_ec2_ebs_s3_architecture.png)
+
+
 ## Steps
 
 ### 1. Launch EC2 & Connect
