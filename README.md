@@ -1,3 +1,16 @@
+
+# AWS EC2 Website + EBS + S3 Backup
+
+![AWS](https://img.shields.io/badge/AWS-EC2%20|%20EBS%20|%20S3-orange?logo=amazon-aws)
+![Linux](https://img.shields.io/badge/Linux-Ubuntu-blue?logo=linux)
+![Web Server](https://img.shields.io/badge/Nginx-Active-brightgreen?logo=nginx)
+![Status](https://img.shields.io/badge/Project-Completed-success)
+
+This project demonstrates hosting a web application on AWS EC2 with persistent storage using EBS and automated backups to S3. It includes secure IAM role configuration, storage setup, and web server configuration.
+
+
+
+
 # AWS EC2 Website with EBS Persistent Storage and S3 Backup
 
 ## Overview
